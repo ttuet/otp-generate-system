@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: otp-redis-system
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/otp_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+logging:
+  level:
+    com.example.otp: DEBUG
